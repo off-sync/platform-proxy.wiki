@@ -1,7 +1,6 @@
-Welcome to the platform-proxy wiki!
-
 # AWS ECS Integration
 ## Container Instance Configuration
+* Container instances must use Weave to enable multi-host networking and DNS resolving using the container host name.
 
 ## Task Definitions
 * Containers must specify a unique host name ending with `.weave.local`
