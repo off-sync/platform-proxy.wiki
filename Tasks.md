@@ -1,1 +1,0 @@
-* Task must specify a group name starting with `com.off-sync.platform:` and followed by the name of the backend.
